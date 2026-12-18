@@ -1,0 +1,673 @@
+product_id,variant_id,category,product_name,size,price,stock_home,stock_store
+SER001,SER001-06,Baju,Baju Pramuka Pendek,6,81000.0,0.0,0.0
+SER001,SER001-07,Baju,Baju Pramuka Pendek,7,83000.0,0.0,6.0
+SER001,SER001-08,Baju,Baju Pramuka Pendek,8,85000.0,0.0,0.0
+SER001,SER001-09,Baju,Baju Pramuka Pendek,9,87000.0,0.0,6.0
+SER001,SER001-10,Baju,Baju Pramuka Pendek,10,89000.0,0.0,3.0
+SER001,SER001-11,Baju,Baju Pramuka Pendek,11,91000.0,0.0,0.0
+SER001,SER001-12,Baju,Baju Pramuka Pendek,12,93000.0,0.0,5.0
+SER001,SER001-13,Baju,Baju Pramuka Pendek,13,95000.0,0.0,4.0
+SER001,SER001-14,Baju,Baju Pramuka Pendek,14,97000.0,0.0,3.0
+SER001,SER001-14-5,Baju,Baju Pramuka Pendek,14 1/2,99000.0,34.0,4.0
+SER001,SER001-15,Baju,Baju Pramuka Pendek,15,101000.0,12.0,1.0
+SER001,SER001-15-5,Baju,Baju Pramuka Pendek,15 1/2,103000.0,0.0,1.0
+SER001,SER001-16,Baju,Baju Pramuka Pendek,16,105000.0,0.0,6.0
+SER001,SER001-17,Baju,Baju Pramuka Pendek,17,107000.0,0.0,7.0
+SER001,SER001-18,Baju,Baju Pramuka Pendek,18,109000.0,0.0,9.0
+SER001,SER001-19,Baju,Baju Pramuka Pendek,19,111000.0,0.0,0.0
+SER001,SER001-20,Baju,Baju Pramuka Pendek,20,113000.0,0.0,6.0
+SER002,SER002-06,Baju,Baju Pramuka Panjang,6,86000.0,0.0,0.0
+SER002,SER002-07,Baju,Baju Pramuka Panjang,7,88000.0,0.0,0.0
+SER002,SER002-08,Baju,Baju Pramuka Panjang,8,90000.0,0.0,3.0
+SER002,SER002-09,Baju,Baju Pramuka Panjang,9,92000.0,0.0,7.0
+SER002,SER002-10,Baju,Baju Pramuka Panjang,10,94000.0,0.0,3.0
+SER002,SER002-11,Baju,Baju Pramuka Panjang,11,96000.0,0.0,0.0
+SER002,SER002-12,Baju,Baju Pramuka Panjang,12,98000.0,0.0,0.0
+SER002,SER002-13,Baju,Baju Pramuka Panjang,13,100000.0,0.0,0.0
+SER002,SER002-14,Baju,Baju Pramuka Panjang,14,102000.0,6.0,2.0
+SER002,SER002-14-5,Baju,Baju Pramuka Panjang,14 1/2,104000.0,0.0,2.0
+SER002,SER002-15,Baju,Baju Pramuka Panjang,15,106000.0,8.0,2.0
+SER002,SER002-15-5,Baju,Baju Pramuka Panjang,15 1/2,108000.0,0.0,3.0
+SER002,SER002-16,Baju,Baju Pramuka Panjang,16,110000.0,6.0,2.0
+SER002,SER002-17,Baju,Baju Pramuka Panjang,17,112000.0,0.0,6.0
+SER002,SER002-18,Baju,Baju Pramuka Panjang,18,114000.0,0.0,4.0
+SER002,SER002-19,Baju,Baju Pramuka Panjang,19,116000.0,0.0,0.0
+SER002,SER002-20,Baju,Baju Pramuka Panjang,20,118000.0,0.0,0.0
+SER003,SER003-06,Baju,Baju Polos Panjang,6,78000.0,0.0,3.0
+SER003,SER003-07,Baju,Baju Polos Panjang,7,80000.0,0.0,4.0
+SER003,SER003-08,Baju,Baju Polos Panjang,8,82000.0,0.0,3.0
+SER003,SER003-09,Baju,Baju Polos Panjang,9,84000.0,0.0,6.0
+SER003,SER003-10,Baju,Baju Polos Panjang,10,86000.0,0.0,2.0
+SER003,SER003-11,Baju,Baju Polos Panjang,11,88000.0,0.0,3.0
+SER003,SER003-12,Baju,Baju Polos Panjang,12,90000.0,5.0,4.0
+SER003,SER003-13,Baju,Baju Polos Panjang,13,92000.0,10.0,3.0
+SER003,SER003-14,Baju,Baju Polos Panjang,14,94000.0,3.0,2.0
+SER003,SER003-14-5,Baju,Baju Polos Panjang,14 1/2,96000.0,0.0,1.0
+SER003,SER003-15,Baju,Baju Polos Panjang,15,98000.0,0.0,2.0
+SER003,SER003-15-5,Baju,Baju Polos Panjang,15 1/2,100000.0,0.0,9.0
+SER003,SER003-16,Baju,Baju Polos Panjang,16,102000.0,0.0,8.0
+SER003,SER003-17,Baju,Baju Polos Panjang,17,104000.0,0.0,3.0
+SER003,SER003-18,Baju,Baju Polos Panjang,18,106000.0,4.0,7.0
+SER003,SER003-19,Baju,Baju Polos Panjang,19,108000.0,0.0,0.0
+SER003,SER003-20,Baju,Baju Polos Panjang,20,110000.0,10.0,3.0
+SER004,SER004-6,Baju,Baju SD Pendek,6,73000.0,0.0,0.0
+SER004,SER004-7,Baju,Baju SD Pendek,7,75000.0,7.0,2.0
+SER004,SER004-8,Baju,Baju SD Pendek,8,77000.0,0.0,6.0
+SER004,SER004-9,Baju,Baju SD Pendek,9,79000.0,0.0,6.0
+SER004,SER004-10,Baju,Baju SD Pendek,10,81000.0,0.0,8.0
+SER004,SER004-11,Baju,Baju SD Pendek,11,83000.0,8.0,3.0
+SER004,SER004-12,Baju,Baju SD Pendek,12,85000.0,7.0,1.0
+SER004,SER004-13,Baju,Baju SD Pendek,13,87000.0,3.0,0.0
+SER005,SER005-12,Baju,Baju SMP Pendek,12,76000.0,2.0,5.0
+SER005,SER005-13,Baju,Baju SMP Pendek,13,78000.0,0.0,0.0
+SER005,SER005-14,Baju,Baju SMP Pendek,14,80000.0,13.0,5.0
+SER005,SER005-14-5,Baju,Baju SMP Pendek,14 1/2,82000.0,0.0,4.0
+SER005,SER005-15,Baju,Baju SMP Pendek,15,84000.0,0.0,0.0
+SER005,SER005-15-5,Baju,Baju SMP Pendek,15 1/2,86000.0,0.0,3.0
+SER005,SER005-16,Baju,Baju SMP Pendek,16,88000.0,0.0,1.0
+SER005,SER005-17,Baju,Baju SMP Pendek,17,90000.0,0.0,4.0
+SER005,SER005-18,Baju,Baju SMP Pendek,18,92000.0,0.0,12.0
+SER005,SER005-19,Baju,Baju SMP Pendek,19,94000.0,0.0,0.0
+SER005,SER005-20,Baju,Baju SMP Pendek,20,96000.0,0.0,0.0
+SER006,SER006-14,Baju,Baju SMA Pendek,14,80000.0,14.0,4.0
+SER006,SER006-14-5,Baju,Baju SMA Pendek,14 1/2,82000.0,0.0,5.0
+SER006,SER006-15,Baju,Baju SMA Pendek,15,84000.0,0.0,3.0
+SER006,SER006-15-5,Baju,Baju SMA Pendek,15 1/2,86000.0,0.0,12.0
+SER006,SER006-16,Baju,Baju SMA Pendek,16,88000.0,0.0,10.0
+SER006,SER006-17,Baju,Baju SMA Pendek,17,90000.0,2.0,3.0
+SER006,SER006-18,Baju,Baju SMA Pendek,18,92000.0,0.0,4.0
+SER006,SER006-19,Baju,Baju SMA Pendek,19,94000.0,0.0,0.0
+SER006,SER006-20,Baju,Baju SMA Pendek,20,96000.0,0.0,12.0
+SER007,SER007-06,Baju,Baju Polos Pendek,6,73000.0,0.0,0.0
+SER007,SER007-07,Baju,Baju Polos Pendek,7,75000.0,0.0,5.0
+SER007,SER007-08,Baju,Baju Polos Pendek,8,77000.0,10.0,5.0
+SER007,SER007-09,Baju,Baju Polos Pendek,9,79000.0,12.0,4.0
+SER007,SER007-10,Baju,Baju Polos Pendek,10,81000.0,6.0,5.0
+SER007,SER007-11,Baju,Baju Polos Pendek,11,83000.0,4.0,5.0
+SER007,SER007-12,Baju,Baju Polos Pendek,12,85000.0,7.0,5.0
+SER007,SER007-13,Baju,Baju Polos Pendek,13,87000.0,9.0,6.0
+SER007,SER007-14,Baju,Baju Polos Pendek,14,89000.0,0.0,6.0
+SER007,SER007-14-5,Baju,Baju Polos Pendek,14 1/2,91000.0,12.0,5.0
+SER007,SER007-15,Baju,Baju Polos Pendek,15,93000.0,0.0,3.0
+SER007,SER007-15-5,Baju,Baju Polos Pendek,15 1/2,95000.0,0.0,4.0
+SER007,SER007-16,Baju,Baju Polos Pendek,16,97000.0,0.0,10.0
+SER007,SER007-17,Baju,Baju Polos Pendek,17,99000.0,0.0,11.0
+SER007,SER007-18,Baju,Baju Polos Pendek,18,101000.0,5.0,11.0
+SER007,SER007-19,Baju,Baju Polos Pendek,19,103000.0,0.0,0.0
+SER007,SER007-20,Baju,Baju Polos Pendek,20,105000.0,0.0,5.0
+SER008,SER008-06,Baju,Baju Siaga Pendek,6,78000.0,0.0,0.0
+SER008,SER008-07,Baju,Baju Siaga Pendek,7,80000.0,13.0,3.0
+SER008,SER008-08,Baju,Baju Siaga Pendek,8,82000.0,12.0,7.0
+SER008,SER008-09,Baju,Baju Siaga Pendek,9,84000.0,0.0,6.0
+SER008,SER008-10,Baju,Baju Siaga Pendek,10,86000.0,0.0,5.0
+SER008,SER008-11,Baju,Baju Siaga Pendek,11,88000.0,0.0,3.0
+SER008,SER008-12,Baju,Baju Siaga Pendek,12,90000.0,0.0,4.0
+SER008,SER008-13,Baju,Baju Siaga Pendek,13,92000.0,2.0,3.0
+SER009,SER009-06,Baju,Baju Siaga Panjang,6,87000.0,0.0,0.0
+SER009,SER009-07,Baju,Baju Siaga Panjang,7,89000.0,0.0,1.0
+SER009,SER009-08,Baju,Baju Siaga Panjang,8,91000.0,3.0,6.0
+SER009,SER009-09,Baju,Baju Siaga Panjang,9,93000.0,11.0,3.0
+SER009,SER009-10,Baju,Baju Siaga Panjang,10,95000.0,0.0,3.0
+SER009,SER009-11,Baju,Baju Siaga Panjang,11,97000.0,0.0,5.0
+SER009,SER009-12,Baju,Baju Siaga Panjang,12,99000.0,3.0,4.0
+SER009,SER009-13,Baju,Baju Siaga Panjang,13,101000.0,2.0,5.0
+SER010,SER010-06,Baju,Baju Pramuka Pembina Pendek,6,94000.0,0.0,0.0
+SER010,SER010-07,Baju,Baju Pramuka Pembina Pendek,7,96000.0,0.0,0.0
+SER010,SER010-08,Baju,Baju Pramuka Pembina Pendek,8,98000.0,0.0,0.0
+SER010,SER010-09,Baju,Baju Pramuka Pembina Pendek,9,100000.0,0.0,0.0
+SER010,SER010-10,Baju,Baju Pramuka Pembina Pendek,10,102000.0,0.0,0.0
+SER010,SER010-11,Baju,Baju Pramuka Pembina Pendek,11,104000.0,0.0,0.0
+SER010,SER010-12,Baju,Baju Pramuka Pembina Pendek,12,106000.0,0.0,0.0
+SER010,SER010-13,Baju,Baju Pramuka Pembina Pendek,13,108000.0,0.0,0.0
+SER010,SER010-14,Baju,Baju Pramuka Pembina Pendek,14,110000.0,0.0,0.0
+SER010,SER010-14-5,Baju,Baju Pramuka Pembina Pendek,14 1/2,112000.0,0.0,0.0
+SER010,SER010-15,Baju,Baju Pramuka Pembina Pendek,15,114000.0,0.0,4.0
+SER010,SER010-15-5,Baju,Baju Pramuka Pembina Pendek,15 1/2,116000.0,0.0,6.0
+SER010,SER010-16,Baju,Baju Pramuka Pembina Pendek,16,118000.0,0.0,3.0
+SER010,SER010-17,Baju,Baju Pramuka Pembina Pendek,17,120000.0,0.0,5.0
+SER010,SER010-18,Baju,Baju Pramuka Pembina Pendek,18,122000.0,0.0,0.0
+SER010,SER010-19,Baju,Baju Pramuka Pembina Pendek,19,124000.0,0.0,0.0
+SER010,SER010-20,Baju,Baju Pramuka Pembina Pendek,20,126000.0,0.0,0.0
+SER011,SER011-06,Baju,Baju Pramuka Pembina Panjang,6,100000.0,0.0,0.0
+SER011,SER011-07,Baju,Baju Pramuka Pembina Panjang,7,102000.0,0.0,0.0
+SER011,SER011-08,Baju,Baju Pramuka Pembina Panjang,8,104000.0,0.0,0.0
+SER011,SER011-09,Baju,Baju Pramuka Pembina Panjang,9,106000.0,0.0,0.0
+SER011,SER011-10,Baju,Baju Pramuka Pembina Panjang,10,108000.0,0.0,0.0
+SER011,SER011-11,Baju,Baju Pramuka Pembina Panjang,11,110000.0,0.0,0.0
+SER011,SER011-12,Baju,Baju Pramuka Pembina Panjang,12,112000.0,0.0,0.0
+SER011,SER011-13,Baju,Baju Pramuka Pembina Panjang,13,114000.0,0.0,0.0
+SER011,SER011-14,Baju,Baju Pramuka Pembina Panjang,14,116000.0,0.0,0.0
+SER011,SER011-14-5,Baju,Baju Pramuka Pembina Panjang,14 1/2,118000.0,0.0,0.0
+SER011,SER011-15,Baju,Baju Pramuka Pembina Panjang,15,120000.0,0.0,5.0
+SER011,SER011-15-5,Baju,Baju Pramuka Pembina Panjang,15 1/2,122000.0,0.0,4.0
+SER011,SER011-16,Baju,Baju Pramuka Pembina Panjang,16,124000.0,0.0,4.0
+SER011,SER011-17,Baju,Baju Pramuka Pembina Panjang,17,126000.0,0.0,0.0
+SER011,SER011-18,Baju,Baju Pramuka Pembina Panjang,18,128000.0,0.0,0.0
+SER011,SER011-19,Baju,Baju Pramuka Pembina Panjang,19,130000.0,0.0,0.0
+SER011,SER011-20,Baju,Baju Pramuka Pembina Panjang,20,132000.0,0.0,0.0
+SER012,SER012-06,Baju,Baju Pramuka Cewek Pendek,6,94000.0,0.0,0.0
+SER012,SER012-07,Baju,Baju Pramuka Cewek Pendek,7,96000.0,0.0,0.0
+SER012,SER012-08,Baju,Baju Pramuka Cewek Pendek,8,98000.0,0.0,0.0
+SER012,SER012-09,Baju,Baju Pramuka Cewek Pendek,9,100000.0,0.0,0.0
+SER012,SER012-10,Baju,Baju Pramuka Cewek Pendek,10,102000.0,0.0,0.0
+SER012,SER012-11,Baju,Baju Pramuka Cewek Pendek,11,104000.0,0.0,0.0
+SER012,SER012-12,Baju,Baju Pramuka Cewek Pendek,12,106000.0,0.0,0.0
+SER012,SER012-13,Baju,Baju Pramuka Cewek Pendek,13,108000.0,0.0,0.0
+SER012,SER012-14,Baju,Baju Pramuka Cewek Pendek,14,110000.0,0.0,0.0
+SER012,SER012-14-5,Baju,Baju Pramuka Cewek Pendek,14 1/2,112000.0,0.0,0.0
+SER012,SER012-15,Baju,Baju Pramuka Cewek Pendek,15,114000.0,0.0,1.0
+SER012,SER012-15-5,Baju,Baju Pramuka Cewek Pendek,15 1/2,116000.0,0.0,1.0
+SER012,SER012-16,Baju,Baju Pramuka Cewek Pendek,16,118000.0,0.0,2.0
+SER012,SER012-17,Baju,Baju Pramuka Cewek Pendek,17,120000.0,0.0,0.0
+SER012,SER012-18,Baju,Baju Pramuka Cewek Pendek,18,122000.0,0.0,0.0
+SER012,SER012-19,Baju,Baju Pramuka Cewek Pendek,19,124000.0,0.0,0.0
+SER012,SER012-20,Baju,Baju Pramuka Cewek Pendek,20,126000.0,0.0,0.0
+SER013,SER013-28,Celana,Celana Putih Pendek Karet,28,70000.0,0.0,0.0
+SER013,SER013-29,Celana,Celana Putih Pendek Karet,29,72000.0,0.0,14.0
+SER013,SER013-30,Celana,Celana Putih Pendek Karet,30,74000.0,0.0,8.0
+SER013,SER013-31,Celana,Celana Putih Pendek Karet,31,76000.0,0.0,10.0
+SER013,SER013-32,Celana,Celana Putih Pendek Karet,32,78000.0,0.0,3.0
+SER013,SER013-33,Celana,Celana Putih Pendek Karet,33,80000.0,0.0,3.0
+SER013,SER013-34,Celana,Celana Putih Pendek Karet,34,82000.0,0.0,20.0
+SER013,SER013-35,Celana,Celana Putih Pendek Karet,35,84000.0,0.0,4.0
+SER013,SER013-36,Celana,Celana Putih Pendek Karet,36,86000.0,12.0,3.0
+SER013,SER013-37,Celana,Celana Putih Pendek Karet,37,88000.0,0.0,0.0
+SER013,SER013-38,Celana,Celana Putih Pendek Karet,38,90000.0,8.0,5.0
+SER013,SER013-39,Celana,Celana Putih Pendek Karet,39,92000.0,0.0,0.0
+SER013,SER013-40,Celana,Celana Putih Pendek Karet,40,94000.0,0.0,5.0
+SER013,SER013-41,Celana,Celana Putih Pendek Karet,41,96000.0,0.0,0.0
+SER013,SER013-42,Celana,Celana Putih Pendek Karet,42,98000.0,0.0,0.0
+SER013,SER013-43,Celana,Celana Putih Pendek Karet,43,100000.0,0.0,0.0
+SER013,SER013-44,Celana,Celana Putih Pendek Karet,44,102000.0,0.0,0.0
+SER014,SER014-27,Celana,Celana Putih Panjang Karet,27,84000.0,10.0,4.0
+SER014,SER014-28,Celana,Celana Putih Panjang Karet,28,86000.0,9.0,2.0
+SER014,SER014-29,Celana,Celana Putih Panjang Karet,29,88000.0,14.0,4.0
+SER014,SER014-30,Celana,Celana Putih Panjang Karet,30,90000.0,5.0,4.0
+SER014,SER014-31,Celana,Celana Putih Panjang Karet,31,92000.0,10.0,2.0
+SER014,SER014-32,Celana,Celana Putih Panjang Karet,32,94000.0,0.0,3.0
+SER014,SER014-33,Celana,Celana Putih Panjang Karet,33,96000.0,4.0,1.0
+SER014,SER014-34,Celana,Celana Putih Panjang Karet,34,98000.0,0.0,1.0
+SER014,SER014-35,Celana,Celana Putih Panjang Karet,35,100000.0,0.0,2.0
+SER014,SER014-36,Celana,Celana Putih Panjang Karet,36,102000.0,5.0,3.0
+SER014,SER014-37,Celana,Celana Putih Panjang Karet,37,104000.0,0.0,0.0
+SER014,SER014-38,Celana,Celana Putih Panjang Karet,38,106000.0,0.0,2.0
+SER014,SER014-39,Celana,Celana Putih Panjang Karet,39,108000.0,0.0,0.0
+SER014,SER014-40,Celana,Celana Putih Panjang Karet,40,110000.0,0.0,3.0
+SER014,SER014-41,Celana,Celana Putih Panjang Karet,41,112000.0,0.0,0.0
+SER014,SER014-42,Celana,Celana Putih Panjang Karet,42,114000.0,0.0,2.0
+SER014,SER014-43,Celana,Celana Putih Panjang Karet,43,116000.0,0.0,0.0
+SER014,SER014-44,Celana,Celana Putih Panjang Karet,44,118000.0,0.0,4.0
+SER015,SER015-26,Celana,Celana Putih Panjang Tidak Karet,26,103000.0,0.0,3.0
+SER015,SER015-27,Celana,Celana Putih Panjang Tidak Karet,27,105000.0,0.0,7.0
+SER015,SER015-28,Celana,Celana Putih Panjang Tidak Karet,28,107000.0,0.0,6.0
+SER015,SER015-29,Celana,Celana Putih Panjang Tidak Karet,29,109000.0,0.0,4.0
+SER015,SER015-30,Celana,Celana Putih Panjang Tidak Karet,30,111000.0,0.0,7.0
+SER015,SER015-31,Celana,Celana Putih Panjang Tidak Karet,31,113000.0,0.0,6.0
+SER015,SER015-32,Celana,Celana Putih Panjang Tidak Karet,32,115000.0,0.0,2.0
+SER015,SER015-33,Celana,Celana Putih Panjang Tidak Karet,33,117000.0,3.0,3.0
+SER015,SER015-34,Celana,Celana Putih Panjang Tidak Karet,34,119000.0,0.0,4.0
+SER015,SER015-35,Celana,Celana Putih Panjang Tidak Karet,35,121000.0,0.0,3.0
+SER015,SER015-36,Celana,Celana Putih Panjang Tidak Karet,36,123000.0,0.0,4.0
+SER015,SER015-37,Celana,Celana Putih Panjang Tidak Karet,37,125000.0,0.0,0.0
+SER015,SER015-38,Celana,Celana Putih Panjang Tidak Karet,38,127000.0,0.0,4.0
+SER015,SER015-39,Celana,Celana Putih Panjang Tidak Karet,39,129000.0,0.0,0.0
+SER015,SER015-40,Celana,Celana Putih Panjang Tidak Karet,40,131000.0,0.0,6.0
+SER015,SER015-41,Celana,Celana Putih Panjang Tidak Karet,41,133000.0,0.0,4.0
+SER015,SER015-42,Celana,Celana Putih Panjang Tidak Karet,42,135000.0,0.0,6.0
+SER015,SER015-43,Celana,Celana Putih Panjang Tidak Karet,43,137000.0,0.0,0.0
+SER015,SER015-44,Celana,Celana Putih Panjang Tidak Karet,44,139000.0,0.0,6.0
+SER016,SER016-27,Celana,Celana Biru Panjang Karet,27,84000.0,0.0,0.0
+SER016,SER016-28,Celana,Celana Biru Panjang Karet,28,86000.0,0.0,0.0
+SER016,SER016-29,Celana,Celana Biru Panjang Karet,29,88000.0,0.0,0.0
+SER016,SER016-30,Celana,Celana Biru Panjang Karet,30,90000.0,0.0,0.0
+SER016,SER016-31,Celana,Celana Biru Panjang Karet,31,92000.0,0.0,0.0
+SER016,SER016-32,Celana,Celana Biru Panjang Karet,32,94000.0,0.0,3.0
+SER016,SER016-33,Celana,Celana Biru Panjang Karet,33,96000.0,9.0,5.0
+SER016,SER016-34,Celana,Celana Biru Panjang Karet,34,98000.0,4.0,4.0
+SER016,SER016-35,Celana,Celana Biru Panjang Karet,35,100000.0,2.0,5.0
+SER016,SER016-36,Celana,Celana Biru Panjang Karet,36,102000.0,2.0,5.0
+SER016,SER016-37,Celana,Celana Biru Panjang Karet,37,104000.0,0.0,0.0
+SER016,SER016-38,Celana,Celana Biru Panjang Karet,38,106000.0,0.0,10.0
+SER016,SER016-39,Celana,Celana Biru Panjang Karet,39,108000.0,0.0,0.0
+SER016,SER016-40,Celana,Celana Biru Panjang Karet,40,110000.0,0.0,7.0
+SER016,SER016-41,Celana,Celana Biru Panjang Karet,41,112000.0,0.0,0.0
+SER016,SER016-42,Celana,Celana Biru Panjang Karet,42,114000.0,0.0,7.0
+SER016,SER016-43,Celana,Celana Biru Panjang Karet,43,116000.0,0.0,0.0
+SER016,SER016-44,Celana,Celana Biru Panjang Karet,44,118000.0,0.0,2.0
+SER017,SER017-27,Celana,Celana Biru Panjang Tidak Karet,27,105000.0,0.0,0.0
+SER017,SER017-28,Celana,Celana Biru Panjang Tidak Karet,28,107000.0,0.0,1.0
+SER017,SER017-29,Celana,Celana Biru Panjang Tidak Karet,29,109000.0,3.0,4.0
+SER017,SER017-30,Celana,Celana Biru Panjang Tidak Karet,30,111000.0,0.0,5.0
+SER017,SER017-31,Celana,Celana Biru Panjang Tidak Karet,31,113000.0,0.0,3.0
+SER017,SER017-32,Celana,Celana Biru Panjang Tidak Karet,32,115000.0,3.0,4.0
+SER017,SER017-33,Celana,Celana Biru Panjang Tidak Karet,33,117000.0,0.0,3.0
+SER017,SER017-34,Celana,Celana Biru Panjang Tidak Karet,34,119000.0,7.0,4.0
+SER017,SER017-35,Celana,Celana Biru Panjang Tidak Karet,35,121000.0,0.0,5.0
+SER017,SER017-36,Celana,Celana Biru Panjang Tidak Karet,36,123000.0,0.0,3.0
+SER017,SER017-37,Celana,Celana Biru Panjang Tidak Karet,37,125000.0,0.0,0.0
+SER017,SER017-38,Celana,Celana Biru Panjang Tidak Karet,38,127000.0,0.0,3.0
+SER017,SER017-39,Celana,Celana Biru Panjang Tidak Karet,39,129000.0,0.0,0.0
+SER017,SER017-40,Celana,Celana Biru Panjang Tidak Karet,40,131000.0,0.0,3.0
+SER017,SER017-41,Celana,Celana Biru Panjang Tidak Karet,41,133000.0,0.0,0.0
+SER017,SER017-42,Celana,Celana Biru Panjang Tidak Karet,42,135000.0,0.0,3.0
+SER017,SER017-43,Celana,Celana Biru Panjang Tidak Karet,43,137000.0,0.0,0.0
+SER017,SER017-44,Celana,Celana Biru Panjang Tidak Karet,44,139000.0,0.0,3.0
+SER018,SER018-27,Celana,Celana Panjang Abu-Abu,27,105000.0,0.0,0.0
+SER018,SER018-28,Celana,Celana Panjang Abu-Abu,28,107000.0,0.0,1.0
+SER018,SER018-29,Celana,Celana Panjang Abu-Abu,29,109000.0,3.0,4.0
+SER018,SER018-30,Celana,Celana Panjang Abu-Abu,30,111000.0,0.0,5.0
+SER018,SER018-31,Celana,Celana Panjang Abu-Abu,31,113000.0,0.0,3.0
+SER018,SER018-32,Celana,Celana Panjang Abu-Abu,32,115000.0,3.0,4.0
+SER018,SER018-33,Celana,Celana Panjang Abu-Abu,33,117000.0,0.0,3.0
+SER018,SER018-34,Celana,Celana Panjang Abu-Abu,34,119000.0,7.0,4.0
+SER018,SER018-35,Celana,Celana Panjang Abu-Abu,35,121000.0,0.0,5.0
+SER018,SER018-36,Celana,Celana Panjang Abu-Abu,36,123000.0,0.0,3.0
+SER018,SER018-37,Celana,Celana Panjang Abu-Abu,37,125000.0,0.0,0.0
+SER018,SER018-38,Celana,Celana Panjang Abu-Abu,38,127000.0,0.0,3.0
+SER018,SER018-39,Celana,Celana Panjang Abu-Abu,39,129000.0,0.0,0.0
+SER018,SER018-40,Celana,Celana Panjang Abu-Abu,40,131000.0,0.0,3.0
+SER018,SER018-41,Celana,Celana Panjang Abu-Abu,41,133000.0,0.0,0.0
+SER018,SER018-42,Celana,Celana Panjang Abu-Abu,42,135000.0,0.0,3.0
+SER018,SER018-43,Celana,Celana Panjang Abu-Abu,43,137000.0,0.0,0.0
+SER018,SER018-44,Celana,Celana Panjang Abu-Abu,44,139000.0,0.0,3.0
+SER019,SER019-27,Celana,Celana Merah Pendek SD,27,68000.0,0.0,4.0
+SER019,SER019-28,Celana,Celana Merah Pendek SD,28,70000.0,0.0,3.0
+SER019,SER019-29,Celana,Celana Merah Pendek SD,29,72000.0,0.0,4.0
+SER019,SER019-30,Celana,Celana Merah Pendek SD,30,74000.0,0.0,3.0
+SER019,SER019-31,Celana,Celana Merah Pendek SD,31,76000.0,3.0,4.0
+SER019,SER019-32,Celana,Celana Merah Pendek SD,32,78000.0,4.0,4.0
+SER019,SER019-33,Celana,Celana Merah Pendek SD,33,80000.0,2.0,2.0
+SER019,SER019-34,Celana,Celana Merah Pendek SD,34,82000.0,6.0,3.0
+SER019,SER019-35,Celana,Celana Merah Pendek SD,35,84000.0,2.0,4.0
+SER019,SER019-36,Celana,Celana Merah Pendek SD,36,86000.0,0.0,5.0
+SER019,SER019-37,Celana,Celana Merah Pendek SD,37,88000.0,0.0,0.0
+SER019,SER019-38,Celana,Celana Merah Pendek SD,38,90000.0,3.0,3.0
+SER019,SER019-39,Celana,Celana Merah Pendek SD,39,92000.0,0.0,0.0
+SER019,SER019-40,Celana,Celana Merah Pendek SD,40,94000.0,0.0,3.0
+SER019,SER019-41,Celana,Celana Merah Pendek SD,41,96000.0,0.0,0.0
+SER019,SER019-42,Celana,Celana Merah Pendek SD,42,98000.0,0.0,0.0
+SER019,SER019-43,Celana,Celana Merah Pendek SD,43,100000.0,0.0,0.0
+SER019,SER019-44,Celana,Celana Merah Pendek SD,44,102000.0,0.0,0.0
+SER020,SER020-27,Celana,Celana Merah Panjang SD,27,84000.0,6.0,5.0
+SER020,SER020-28,Celana,Celana Merah Panjang SD,28,86000.0,7.0,3.0
+SER020,SER020-29,Celana,Celana Merah Panjang SD,29,88000.0,5.0,3.0
+SER020,SER020-30,Celana,Celana Merah Panjang SD,30,90000.0,0.0,2.0
+SER020,SER020-31,Celana,Celana Merah Panjang SD,31,92000.0,0.0,3.0
+SER020,SER020-32,Celana,Celana Merah Panjang SD,32,94000.0,0.0,3.0
+SER020,SER020-33,Celana,Celana Merah Panjang SD,33,96000.0,0.0,3.0
+SER020,SER020-34,Celana,Celana Merah Panjang SD,34,98000.0,9.0,5.0
+SER020,SER020-35,Celana,Celana Merah Panjang SD,35,100000.0,3.0,5.0
+SER020,SER020-36,Celana,Celana Merah Panjang SD,36,102000.0,2.0,3.0
+SER020,SER020-37,Celana,Celana Merah Panjang SD,37,104000.0,0.0,0.0
+SER020,SER020-38,Celana,Celana Merah Panjang SD,38,106000.0,0.0,1.0
+SER020,SER020-39,Celana,Celana Merah Panjang SD,39,108000.0,0.0,0.0
+SER020,SER020-40,Celana,Celana Merah Panjang SD,40,110000.0,0.0,4.0
+SER020,SER020-41,Celana,Celana Merah Panjang SD,41,112000.0,0.0,0.0
+SER020,SER020-42,Celana,Celana Merah Panjang SD,42,114000.0,0.0,5.0
+SER020,SER020-43,Celana,Celana Merah Panjang SD,43,116000.0,0.0,0.0
+SER020,SER020-44,Celana,Celana Merah Panjang SD,44,118000.0,0.0,6.0
+SER021,SER021-27,Celana,Celana Hijau Panjang,27,84000.0,0.0,1.0
+SER021,SER021-28,Celana,Celana Hijau Panjang,28,86000.0,0.0,1.0
+SER021,SER021-29,Celana,Celana Hijau Panjang,29,88000.0,3.0,1.0
+SER021,SER021-30,Celana,Celana Hijau Panjang,30,90000.0,3.0,2.0
+SER021,SER021-31,Celana,Celana Hijau Panjang,31,92000.0,0.0,2.0
+SER021,SER021-32,Celana,Celana Hijau Panjang,32,94000.0,4.0,1.0
+SER021,SER021-33,Celana,Celana Hijau Panjang,33,96000.0,4.0,2.0
+SER021,SER021-34,Celana,Celana Hijau Panjang,34,98000.0,0.0,4.0
+SER021,SER021-35,Celana,Celana Hijau Panjang,35,100000.0,2.0,2.0
+SER021,SER021-36,Celana,Celana Hijau Panjang,36,102000.0,0.0,4.0
+SER021,SER021-37,Celana,Celana Hijau Panjang,37,104000.0,0.0,0.0
+SER021,SER021-38,Celana,Celana Hijau Panjang,38,106000.0,3.0,3.0
+SER021,SER021-39,Celana,Celana Hijau Panjang,39,108000.0,0.0,0.0
+SER021,SER021-40,Celana,Celana Hijau Panjang,40,110000.0,2.0,2.0
+SER021,SER021-41,Celana,Celana Hijau Panjang,41,112000.0,0.0,0.0
+SER021,SER021-42,Celana,Celana Hijau Panjang,42,114000.0,0.0,0.0
+SER021,SER021-43,Celana,Celana Hijau Panjang,43,116000.0,0.0,0.0
+SER021,SER021-44,Celana,Celana Hijau Panjang,44,118000.0,0.0,2.0
+SER022,SER022-27,Celana,Celana Pramuka Pendek Karet Gemblok,27,93000.0,0.0,0.0
+SER022,SER022-28,Celana,Celana Pramuka Pendek Karet Gemblok,28,95000.0,0.0,0.0
+SER022,SER022-29,Celana,Celana Pramuka Pendek Karet Gemblok,29,97000.0,0.0,2.0
+SER022,SER022-30,Celana,Celana Pramuka Pendek Karet Gemblok,30,99000.0,10.0,2.0
+SER022,SER022-31,Celana,Celana Pramuka Pendek Karet Gemblok,31,101000.0,9.0,4.0
+SER022,SER022-32,Celana,Celana Pramuka Pendek Karet Gemblok,32,103000.0,10.0,4.0
+SER022,SER022-33,Celana,Celana Pramuka Pendek Karet Gemblok,33,105000.0,8.0,3.0
+SER022,SER022-34,Celana,Celana Pramuka Pendek Karet Gemblok,34,107000.0,5.0,4.0
+SER022,SER022-35,Celana,Celana Pramuka Pendek Karet Gemblok,35,109000.0,8.0,5.0
+SER022,SER022-36,Celana,Celana Pramuka Pendek Karet Gemblok,36,111000.0,13.0,4.0
+SER022,SER022-37,Celana,Celana Pramuka Pendek Karet Gemblok,37,113000.0,0.0,0.0
+SER022,SER022-38,Celana,Celana Pramuka Pendek Karet Gemblok,38,115000.0,5.0,0.0
+SER022,SER022-39,Celana,Celana Pramuka Pendek Karet Gemblok,39,117000.0,0.0,0.0
+SER022,SER022-40,Celana,Celana Pramuka Pendek Karet Gemblok,40,119000.0,14.0,3.0
+SER022,SER022-41,Celana,Celana Pramuka Pendek Karet Gemblok,41,121000.0,0.0,0.0
+SER022,SER022-42,Celana,Celana Pramuka Pendek Karet Gemblok,42,123000.0,0.0,0.0
+SER022,SER022-43,Celana,Celana Pramuka Pendek Karet Gemblok,43,125000.0,0.0,0.0
+SER022,SER022-44,Celana,Celana Pramuka Pendek Karet Gemblok,44,127000.0,0.0,0.0
+SER023,SER023-27,Celana,Celana Pramuka Panjang Karet Gemblok,27,107000.0,3.0,2.0
+SER023,SER023-28,Celana,Celana Pramuka Panjang Karet Gemblok,28,109000.0,2.0,3.0
+SER023,SER023-29,Celana,Celana Pramuka Panjang Karet Gemblok,29,111000.0,3.0,3.0
+SER023,SER023-30,Celana,Celana Pramuka Panjang Karet Gemblok,30,113000.0,5.0,3.0
+SER023,SER023-31,Celana,Celana Pramuka Panjang Karet Gemblok,31,115000.0,0.0,2.0
+SER023,SER023-32,Celana,Celana Pramuka Panjang Karet Gemblok,32,117000.0,0.0,4.0
+SER023,SER023-33,Celana,Celana Pramuka Panjang Karet Gemblok,33,119000.0,2.0,1.0
+SER023,SER023-34,Celana,Celana Pramuka Panjang Karet Gemblok,34,121000.0,0.0,2.0
+SER023,SER023-35,Celana,Celana Pramuka Panjang Karet Gemblok,35,123000.0,0.0,1.0
+SER023,SER023-36,Celana,Celana Pramuka Panjang Karet Gemblok,36,125000.0,0.0,2.0
+SER023,SER023-37,Celana,Celana Pramuka Panjang Karet Gemblok,37,127000.0,0.0,0.0
+SER023,SER023-38,Celana,Celana Pramuka Panjang Karet Gemblok,38,129000.0,0.0,1.0
+SER023,SER023-39,Celana,Celana Pramuka Panjang Karet Gemblok,39,131000.0,0.0,0.0
+SER023,SER023-40,Celana,Celana Pramuka Panjang Karet Gemblok,40,133000.0,3.0,2.0
+SER023,SER023-41,Celana,Celana Pramuka Panjang Karet Gemblok,41,135000.0,0.0,0.0
+SER023,SER023-42,Celana,Celana Pramuka Panjang Karet Gemblok,42,137000.0,0.0,3.0
+SER023,SER023-43,Celana,Celana Pramuka Panjang Karet Gemblok,43,139000.0,0.0,0.0
+SER023,SER023-44,Celana,Celana Pramuka Panjang Karet Gemblok,44,141000.0,0.0,3.0
+SER024,SER024-27,Celana,Celana Pramuka Panjang Karet,27,84000.0,0.0,3.0
+SER024,SER024-28,Celana,Celana Pramuka Panjang Karet,28,86000.0,0.0,3.0
+SER024,SER024-29,Celana,Celana Pramuka Panjang Karet,29,88000.0,0.0,7.0
+SER024,SER024-30,Celana,Celana Pramuka Panjang Karet,30,90000.0,0.0,6.0
+SER024,SER024-31,Celana,Celana Pramuka Panjang Karet,31,92000.0,0.0,6.0
+SER024,SER024-32,Celana,Celana Pramuka Panjang Karet,32,94000.0,0.0,4.0
+SER024,SER024-33,Celana,Celana Pramuka Panjang Karet,33,96000.0,0.0,3.0
+SER024,SER024-34,Celana,Celana Pramuka Panjang Karet,34,98000.0,0.0,8.0
+SER024,SER024-35,Celana,Celana Pramuka Panjang Karet,35,100000.0,0.0,5.0
+SER024,SER024-36,Celana,Celana Pramuka Panjang Karet,36,102000.0,0.0,4.0
+SER024,SER024-37,Celana,Celana Pramuka Panjang Karet,37,104000.0,0.0,0.0
+SER024,SER024-38,Celana,Celana Pramuka Panjang Karet,38,106000.0,0.0,5.0
+SER024,SER024-39,Celana,Celana Pramuka Panjang Karet,39,108000.0,0.0,0.0
+SER024,SER024-40,Celana,Celana Pramuka Panjang Karet,40,110000.0,0.0,5.0
+SER024,SER024-41,Celana,Celana Pramuka Panjang Karet,41,112000.0,0.0,0.0
+SER024,SER024-42,Celana,Celana Pramuka Panjang Karet,42,114000.0,0.0,3.0
+SER024,SER024-43,Celana,Celana Pramuka Panjang Karet,43,116000.0,0.0,0.0
+SER024,SER024-44,Celana,Celana Pramuka Panjang Karet,44,118000.0,0.0,7.0
+SER025,SER025-26,Celana,Celana Pramuka Pendek,26,66000.0,0.0,5.0
+SER025,SER025-27,Celana,Celana Pramuka Pendek,27,68000.0,3.0,5.0
+SER025,SER025-28,Celana,Celana Pramuka Pendek,28,70000.0,0.0,4.0
+SER025,SER025-29,Celana,Celana Pramuka Pendek,29,72000.0,0.0,4.0
+SER025,SER025-30,Celana,Celana Pramuka Pendek,30,74000.0,0.0,3.0
+SER025,SER025-31,Celana,Celana Pramuka Pendek,31,76000.0,0.0,4.0
+SER025,SER025-32,Celana,Celana Pramuka Pendek,32,78000.0,0.0,5.0
+SER025,SER025-33,Celana,Celana Pramuka Pendek,33,80000.0,0.0,5.0
+SER025,SER025-34,Celana,Celana Pramuka Pendek,34,82000.0,0.0,4.0
+SER025,SER025-35,Celana,Celana Pramuka Pendek,35,84000.0,3.0,5.0
+SER025,SER025-36,Celana,Celana Pramuka Pendek,36,86000.0,0.0,0.0
+SER025,SER025-37,Celana,Celana Pramuka Pendek,37,88000.0,0.0,0.0
+SER025,SER025-38,Celana,Celana Pramuka Pendek,38,90000.0,0.0,5.0
+SER025,SER025-39,Celana,Celana Pramuka Pendek,39,92000.0,0.0,0.0
+SER025,SER025-40,Celana,Celana Pramuka Pendek,40,94000.0,0.0,5.0
+SER025,SER025-41,Celana,Celana Pramuka Pendek,41,96000.0,0.0,0.0
+SER025,SER025-42,Celana,Celana Pramuka Pendek,42,98000.0,0.0,0.0
+SER025,SER025-43,Celana,Celana Pramuka Pendek,43,100000.0,0.0,0.0
+SER025,SER025-44,Celana,Celana Pramuka Pendek,44,102000.0,0.0,0.0
+SER026,SER026-27,Celana,Celana Pramuka Panjang Tidak Karet,27,105000.0,0.0,4.0
+SER026,SER026-28,Celana,Celana Pramuka Panjang Tidak Karet,28,107000.0,0.0,4.0
+SER026,SER026-29,Celana,Celana Pramuka Panjang Tidak Karet,29,109000.0,0.0,3.0
+SER026,SER026-30,Celana,Celana Pramuka Panjang Tidak Karet,30,111000.0,0.0,4.0
+SER026,SER026-31,Celana,Celana Pramuka Panjang Tidak Karet,31,113000.0,0.0,6.0
+SER026,SER026-32,Celana,Celana Pramuka Panjang Tidak Karet,32,115000.0,0.0,8.0
+SER026,SER026-33,Celana,Celana Pramuka Panjang Tidak Karet,33,117000.0,0.0,4.0
+SER026,SER026-34,Celana,Celana Pramuka Panjang Tidak Karet,34,119000.0,0.0,7.0
+SER026,SER026-35,Celana,Celana Pramuka Panjang Tidak Karet,35,121000.0,0.0,6.0
+SER026,SER026-36,Celana,Celana Pramuka Panjang Tidak Karet,36,123000.0,0.0,2.0
+SER026,SER026-37,Celana,Celana Pramuka Panjang Tidak Karet,37,125000.0,0.0,0.0
+SER026,SER026-38,Celana,Celana Pramuka Panjang Tidak Karet,38,127000.0,0.0,5.0
+SER026,SER026-39,Celana,Celana Pramuka Panjang Tidak Karet,39,129000.0,0.0,0.0
+SER026,SER026-40,Celana,Celana Pramuka Panjang Tidak Karet,40,131000.0,0.0,5.0
+SER026,SER026-41,Celana,Celana Pramuka Panjang Tidak Karet,41,133000.0,0.0,0.0
+SER026,SER026-42,Celana,Celana Pramuka Panjang Tidak Karet,42,135000.0,0.0,6.0
+SER026,SER026-43,Celana,Celana Pramuka Panjang Tidak Karet,43,137000.0,0.0,0.0
+SER026,SER026-44,Celana,Celana Pramuka Panjang Tidak Karet,44,139000.0,0.0,13.0
+SER027,SER027-27,Celana,Celana Pramuka Panjang Gemblok Tidak Karet,27,141000.0,0.0,0.0
+SER027,SER027-28,Celana,Celana Pramuka Panjang Gemblok Tidak Karet,28,143000.0,0.0,7.0
+SER027,SER027-29,Celana,Celana Pramuka Panjang Gemblok Tidak Karet,29,145000.0,0.0,12.0
+SER027,SER027-30,Celana,Celana Pramuka Panjang Gemblok Tidak Karet,30,147000.0,0.0,2.0
+SER027,SER027-31,Celana,Celana Pramuka Panjang Gemblok Tidak Karet,31,149000.0,4.0,4.0
+SER027,SER027-32,Celana,Celana Pramuka Panjang Gemblok Tidak Karet,32,151000.0,0.0,4.0
+SER027,SER027-33,Celana,Celana Pramuka Panjang Gemblok Tidak Karet,33,153000.0,0.0,0.0
+SER027,SER027-34,Celana,Celana Pramuka Panjang Gemblok Tidak Karet,34,155000.0,0.0,6.0
+SER027,SER027-35,Celana,Celana Pramuka Panjang Gemblok Tidak Karet,35,157000.0,0.0,2.0
+SER027,SER027-36,Celana,Celana Pramuka Panjang Gemblok Tidak Karet,36,159000.0,0.0,6.0
+SER027,SER027-37,Celana,Celana Pramuka Panjang Gemblok Tidak Karet,37,161000.0,0.0,0.0
+SER027,SER027-38,Celana,Celana Pramuka Panjang Gemblok Tidak Karet,38,163000.0,0.0,3.0
+SER027,SER027-39,Celana,Celana Pramuka Panjang Gemblok Tidak Karet,39,165000.0,0.0,0.0
+SER027,SER027-40,Celana,Celana Pramuka Panjang Gemblok Tidak Karet,40,167000.0,0.0,4.0
+SER027,SER027-41,Celana,Celana Pramuka Panjang Gemblok Tidak Karet,41,169000.0,0.0,0.0
+SER027,SER027-42,Celana,Celana Pramuka Panjang Gemblok Tidak Karet,42,171000.0,0.0,5.0
+SER027,SER027-43,Celana,Celana Pramuka Panjang Gemblok Tidak Karet,43,173000.0,0.0,0.0
+SER027,SER027-44,Celana,Celana Pramuka Panjang Gemblok Tidak Karet,44,175000.0,0.0,0.0
+SER028,SER028-27,Celana,Celana Putih Pendek Tidak Karet,27,81000.0,0.0,8.0
+SER028,SER028-28,Celana,Celana Putih Pendek Tidak Karet,28,83000.0,0.0,0.0
+SER028,SER028-29,Celana,Celana Putih Pendek Tidak Karet,29,85000.0,0.0,2.0
+SER028,SER028-30,Celana,Celana Putih Pendek Tidak Karet,30,87000.0,0.0,3.0
+SER028,SER028-31,Celana,Celana Putih Pendek Tidak Karet,31,89000.0,0.0,3.0
+SER028,SER028-32,Celana,Celana Putih Pendek Tidak Karet,32,91000.0,0.0,0.0
+SER028,SER028-33,Celana,Celana Putih Pendek Tidak Karet,33,93000.0,0.0,1.0
+SER028,SER028-34,Celana,Celana Putih Pendek Tidak Karet,34,95000.0,0.0,1.0
+SER028,SER028-35,Celana,Celana Putih Pendek Tidak Karet,35,97000.0,0.0,2.0
+SER028,SER028-36,Celana,Celana Putih Pendek Tidak Karet,36,99000.0,0.0,0.0
+SER028,SER028-37,Celana,Celana Putih Pendek Tidak Karet,37,101000.0,0.0,0.0
+SER028,SER028-38,Celana,Celana Putih Pendek Tidak Karet,38,103000.0,0.0,0.0
+SER028,SER028-39,Celana,Celana Putih Pendek Tidak Karet,39,105000.0,0.0,0.0
+SER028,SER028-40,Celana,Celana Putih Pendek Tidak Karet,40,107000.0,0.0,0.0
+SER028,SER028-41,Celana,Celana Putih Pendek Tidak Karet,41,109000.0,0.0,0.0
+SER028,SER028-42,Celana,Celana Putih Pendek Tidak Karet,42,111000.0,0.0,0.0
+SER028,SER028-43,Celana,Celana Putih Pendek Tidak Karet,43,113000.0,0.0,0.0
+SER028,SER028-44,Celana,Celana Putih Pendek Tidak Karet,44,115000.0,0.0,0.0
+SER029,SER029-27,Celana,Celana Hitam Panjang Tidak Karet,27,84000.0,0.0,7.0
+SER029,SER029-28,Celana,Celana Hitam Panjang Tidak Karet,28,86000.0,0.0,3.0
+SER029,SER029-29,Celana,Celana Hitam Panjang Tidak Karet,29,88000.0,2.0,3.0
+SER029,SER029-30,Celana,Celana Hitam Panjang Tidak Karet,30,90000.0,0.0,5.0
+SER029,SER029-31,Celana,Celana Hitam Panjang Tidak Karet,31,92000.0,0.0,3.0
+SER029,SER029-32,Celana,Celana Hitam Panjang Tidak Karet,32,94000.0,0.0,4.0
+SER029,SER029-33,Celana,Celana Hitam Panjang Tidak Karet,33,96000.0,0.0,5.0
+SER029,SER029-34,Celana,Celana Hitam Panjang Tidak Karet,34,98000.0,0.0,6.0
+SER029,SER029-35,Celana,Celana Hitam Panjang Tidak Karet,35,100000.0,0.0,6.0
+SER029,SER029-36,Celana,Celana Hitam Panjang Tidak Karet,36,102000.0,0.0,6.0
+SER029,SER029-37,Celana,Celana Hitam Panjang Tidak Karet,37,104000.0,0.0,0.0
+SER029,SER029-38,Celana,Celana Hitam Panjang Tidak Karet,38,106000.0,0.0,6.0
+SER029,SER029-39,Celana,Celana Hitam Panjang Tidak Karet,39,108000.0,0.0,0.0
+SER029,SER029-40,Celana,Celana Hitam Panjang Tidak Karet,40,110000.0,0.0,6.0
+SER029,SER029-41,Celana,Celana Hitam Panjang Tidak Karet,41,112000.0,0.0,0.0
+SER029,SER029-42,Celana,Celana Hitam Panjang Tidak Karet,42,114000.0,0.0,5.0
+SER029,SER029-43,Celana,Celana Hitam Panjang Tidak Karet,43,116000.0,0.0,0.0
+SER029,SER029-44,Celana,Celana Hitam Panjang Tidak Karet,44,118000.0,0.0,0.0
+SER030,SER030-26,Celana,Celana Hitam Panjang Karet,26,103000.0,0.0,2.0
+SER030,SER030-27,Celana,Celana Hitam Panjang Karet,27,105000.0,0.0,6.0
+SER030,SER030-28,Celana,Celana Hitam Panjang Karet,28,107000.0,0.0,4.0
+SER030,SER030-29,Celana,Celana Hitam Panjang Karet,29,109000.0,0.0,4.0
+SER030,SER030-30,Celana,Celana Hitam Panjang Karet,30,111000.0,0.0,5.0
+SER030,SER030-31,Celana,Celana Hitam Panjang Karet,31,113000.0,0.0,7.0
+SER030,SER030-32,Celana,Celana Hitam Panjang Karet,32,115000.0,0.0,3.0
+SER030,SER030-33,Celana,Celana Hitam Panjang Karet,33,117000.0,0.0,8.0
+SER030,SER030-34,Celana,Celana Hitam Panjang Karet,34,119000.0,0.0,6.0
+SER030,SER030-35,Celana,Celana Hitam Panjang Karet,35,121000.0,0.0,5.0
+SER030,SER030-36,Celana,Celana Hitam Panjang Karet,36,123000.0,0.0,5.0
+SER030,SER030-37,Celana,Celana Hitam Panjang Karet,37,125000.0,0.0,0.0
+SER030,SER030-38,Celana,Celana Hitam Panjang Karet,38,127000.0,0.0,6.0
+SER030,SER030-39,Celana,Celana Hitam Panjang Karet,39,129000.0,0.0,0.0
+SER030,SER030-40,Celana,Celana Hitam Panjang Karet,40,131000.0,0.0,6.0
+SER030,SER030-41,Celana,Celana Hitam Panjang Karet,41,133000.0,0.0,0.0
+SER030,SER030-42,Celana,Celana Hitam Panjang Karet,42,135000.0,0.0,0.0
+SER030,SER030-43,Celana,Celana Hitam Panjang Karet,43,137000.0,0.0,0.0
+SER030,SER030-44,Celana,Celana Hitam Panjang Karet,44,139000.0,0.0,0.0
+SER031,SER031-27,Celana,Celana SMP Pendek,27,81000.0,0.0,0.0
+SER031,SER031-28,Celana,Celana SMP Pendek,28,83000.0,0.0,0.0
+SER031,SER031-29,Celana,Celana SMP Pendek,29,85000.0,0.0,0.0
+SER031,SER031-30,Celana,Celana SMP Pendek,30,87000.0,0.0,0.0
+SER031,SER031-31,Celana,Celana SMP Pendek,31,89000.0,0.0,1.0
+SER031,SER031-32,Celana,Celana SMP Pendek,32,91000.0,0.0,0.0
+SER031,SER031-33,Celana,Celana SMP Pendek,33,93000.0,0.0,0.0
+SER031,SER031-34,Celana,Celana SMP Pendek,34,95000.0,0.0,0.0
+SER031,SER031-35,Celana,Celana SMP Pendek,35,97000.0,0.0,0.0
+SER031,SER031-36,Celana,Celana SMP Pendek,36,99000.0,0.0,3.0
+SER031,SER031-37,Celana,Celana SMP Pendek,37,101000.0,0.0,0.0
+SER031,SER031-38,Celana,Celana SMP Pendek,38,103000.0,0.0,0.0
+SER031,SER031-39,Celana,Celana SMP Pendek,39,105000.0,0.0,0.0
+SER031,SER031-40,Celana,Celana SMP Pendek,40,107000.0,0.0,0.0
+SER031,SER031-41,Celana,Celana SMP Pendek,41,109000.0,0.0,0.0
+SER031,SER031-42,Celana,Celana SMP Pendek,42,111000.0,0.0,0.0
+SER031,SER031-43,Celana,Celana SMP Pendek,43,113000.0,0.0,0.0
+SER031,SER031-44,Celana,Celana SMP Pendek,44,115000.0,0.0,0.0
+SER032,SER032-04,Rok,Rok Pramuka Kulot Pendek,4,105000.0,0.0,4.0
+SER032,SER032-05,Rok,Rok Pramuka Kulot Pendek,5,108000.0,0.0,5.0
+SER032,SER032-06,Rok,Rok Pramuka Kulot Pendek,6,111000.0,0.0,5.0
+SER032,SER032-07,Rok,Rok Pramuka Kulot Pendek,7,114000.0,3.0,10.0
+SER032,SER032-08,Rok,Rok Pramuka Kulot Pendek,8,117000.0,2.0,5.0
+SER032,SER032-09,Rok,Rok Pramuka Kulot Pendek,9,120000.0,0.0,4.0
+SER032,SER032-10,Rok,Rok Pramuka Kulot Pendek,10,123000.0,0.0,6.0
+SER032,SER032-11,Rok,Rok Pramuka Kulot Pendek,11,126000.0,0.0,3.0
+SER032,SER032-12,Rok,Rok Pramuka Kulot Pendek,12,129000.0,0.0,6.0
+SER033,SER033-1,Rok,Rok Pramuka Kulot Panjang,1,135000.0,0.0,4.0
+SER033,SER033-2,Rok,Rok Pramuka Kulot Panjang,2,138000.0,0.0,3.0
+SER033,SER033-3,Rok,Rok Pramuka Kulot Panjang,3,141000.0,0.0,0.0
+SER033,SER033-4,Rok,Rok Pramuka Kulot Panjang,4,144000.0,2.0,3.0
+SER033,SER033-5,Rok,Rok Pramuka Kulot Panjang,5,147000.0,0.0,3.0
+SER033,SER033-6,Rok,Rok Pramuka Kulot Panjang,6,150000.0,2.0,3.0
+SER033,SER033-S,Rok,Rok Pramuka Kulot Panjang,S,153000.0,3.0,3.0
+SER033,SER033-M,Rok,Rok Pramuka Kulot Panjang,M,156000.0,2.0,1.0
+SER033,SER033-L,Rok,Rok Pramuka Kulot Panjang,L,159000.0,5.0,2.0
+SER033,SER033-XL,Rok,Rok Pramuka Kulot Panjang,XL,162000.0,6.0,2.0
+SER033,SER033-L3,Rok,Rok Pramuka Kulot Panjang,L3,165000.0,2.0,0.0
+SER034,SER034-02,Rok,Rok Putih Pendek SD Rempel,2,71000.0,0.0,0.0
+SER034,SER034-03,Rok,Rok Putih Pendek SD Rempel,3,73000.0,0.0,6.0
+SER034,SER034-04,Rok,Rok Putih Pendek SD Rempel,4,75000.0,5.0,5.0
+SER034,SER034-05,Rok,Rok Putih Pendek SD Rempel,5,77000.0,3.0,4.0
+SER034,SER034-06,Rok,Rok Putih Pendek SD Rempel,6,79000.0,6.0,5.0
+SER034,SER034-07,Rok,Rok Putih Pendek SD Rempel,7,81000.0,0.0,5.0
+SER034,SER034-08,Rok,Rok Putih Pendek SD Rempel,8,83000.0,4.0,5.0
+SER034,SER034-09,Rok,Rok Putih Pendek SD Rempel,9,85000.0,0.0,3.0
+SER034,SER034-10,Rok,Rok Putih Pendek SD Rempel,10,87000.0,0.0,6.0
+SER034,SER034-11,Rok,Rok Putih Pendek SD Rempel,11,89000.0,3.0,5.0
+SER034,SER034-12,Rok,Rok Putih Pendek SD Rempel,12,91000.0,0.0,5.0
+SER035,SER035-02,Rok,Rok Merah Pendek SD Rempel,2,71000.0,0.0,0.0
+SER035,SER035-03,Rok,Rok Merah Pendek SD Rempel,3,73000.0,0.0,0.0
+SER035,SER035-04,Rok,Rok Merah Pendek SD Rempel,4,75000.0,4.0,5.0
+SER035,SER035-05,Rok,Rok Merah Pendek SD Rempel,5,77000.0,0.0,4.0
+SER035,SER035-06,Rok,Rok Merah Pendek SD Rempel,6,79000.0,5.0,5.0
+SER035,SER035-07,Rok,Rok Merah Pendek SD Rempel,7,81000.0,0.0,6.0
+SER035,SER035-08,Rok,Rok Merah Pendek SD Rempel,8,83000.0,0.0,5.0
+SER035,SER035-09,Rok,Rok Merah Pendek SD Rempel,9,85000.0,0.0,4.0
+SER035,SER035-10,Rok,Rok Merah Pendek SD Rempel,10,87000.0,0.0,5.0
+SER035,SER035-11,Rok,Rok Merah Pendek SD Rempel,11,89000.0,0.0,4.0
+SER035,SER035-12,Rok,Rok Merah Pendek SD Rempel,12,91000.0,0.0,6.0
+SER036,SER036-02,Rok,Rok Pramuka Pendek,2,71000.0,0.0,0.0
+SER036,SER036-03,Rok,Rok Pramuka Pendek,3,73000.0,0.0,0.0
+SER036,SER036-04,Rok,Rok Pramuka Pendek,4,75000.0,4.0,5.0
+SER036,SER036-05,Rok,Rok Pramuka Pendek,5,77000.0,0.0,5.0
+SER036,SER036-06,Rok,Rok Pramuka Pendek,6,79000.0,5.0,5.0
+SER036,SER036-07,Rok,Rok Pramuka Pendek,7,81000.0,0.0,0.0
+SER036,SER036-08,Rok,Rok Pramuka Pendek,8,83000.0,0.0,5.0
+SER036,SER036-09,Rok,Rok Pramuka Pendek,9,85000.0,0.0,5.0
+SER036,SER036-10,Rok,Rok Pramuka Pendek,10,87000.0,0.0,5.0
+SER036,SER036-11,Rok,Rok Pramuka Pendek,11,89000.0,0.0,4.0
+SER036,SER036-12,Rok,Rok Pramuka Pendek,12,91000.0,2.0,5.0
+SER037,SER037-01,Rok,Rok Putih Panjang,1,93000.0,0.0,2.0
+SER037,SER037-02,Rok,Rok Putih Panjang,2,95000.0,7.0,1.0
+SER037,SER037-03,Rok,Rok Putih Panjang,3,97000.0,0.0,3.0
+SER037,SER037-04,Rok,Rok Putih Panjang,4,99000.0,0.0,4.0
+SER037,SER037-05,Rok,Rok Putih Panjang,5,101000.0,2.0,0.0
+SER037,SER037-06,Rok,Rok Putih Panjang,6,103000.0,0.0,1.0
+SER037,SER037-S,Rok,Rok Putih Panjang,S,107000.0,10.0,5.0
+SER037,SER037-M,Rok,Rok Putih Panjang,M,111000.0,10.0,0.0
+SER037,SER037-L,Rok,Rok Putih Panjang,L,115000.0,9.0,0.0
+SER037,SER037-XL,Rok,Rok Putih Panjang,XL,119000.0,10.0,3.0
+SER037,SER037-L3,Rok,Rok Putih Panjang,L3,123000.0,5.0,0.0
+SER037,SER037-L4,Rok,Rok Putih Panjang,L4,127000.0,2.0,3.0
+SER037,SER037-L5,Rok,Rok Putih Panjang,L5,131000.0,2.0,2.0
+SER037,SER037-L6,Rok,Rok Putih Panjang,L6,135000.0,2.0,1.0
+SER038,SER038-01,Rok,Rok Merah Panjang,1,93000.0,0.0,6.0
+SER038,SER038-02,Rok,Rok Merah Panjang,2,95000.0,4.0,5.0
+SER038,SER038-03,Rok,Rok Merah Panjang,3,97000.0,5.0,3.0
+SER038,SER038-04,Rok,Rok Merah Panjang,4,99000.0,0.0,4.0
+SER038,SER038-05,Rok,Rok Merah Panjang,5,101000.0,5.0,6.0
+SER038,SER038-06,Rok,Rok Merah Panjang,6,103000.0,3.0,1.0
+SER038,SER038-S,Rok,Rok Merah Panjang,S,107000.0,5.0,4.0
+SER038,SER038-M,Rok,Rok Merah Panjang,M,111000.0,0.0,5.0
+SER038,SER038-L,Rok,Rok Merah Panjang,L,115000.0,0.0,3.0
+SER038,SER038-XL,Rok,Rok Merah Panjang,XL,119000.0,2.0,2.0
+SER038,SER038-L3,Rok,Rok Merah Panjang,L3,123000.0,2.0,3.0
+SER038,SER038-L4,Rok,Rok Merah Panjang,L4,127000.0,0.0,0.0
+SER038,SER038-L5,Rok,Rok Merah Panjang,L5,131000.0,0.0,0.0
+SER038,SER038-L6,Rok,Rok Merah Panjang,L6,135000.0,0.0,0.0
+SER039,SER039-01,Rok,Rok Hijau Panjang,1,93000.0,4.0,5.0
+SER039,SER039-02,Rok,Rok Hijau Panjang,2,95000.0,0.0,3.0
+SER039,SER039-03,Rok,Rok Hijau Panjang,3,97000.0,0.0,3.0
+SER039,SER039-04,Rok,Rok Hijau Panjang,4,99000.0,0.0,3.0
+SER039,SER039-05,Rok,Rok Hijau Panjang,5,101000.0,0.0,4.0
+SER039,SER039-06,Rok,Rok Hijau Panjang,6,103000.0,8.0,4.0
+SER039,SER039-S,Rok,Rok Hijau Panjang,S,107000.0,0.0,5.0
+SER039,SER039-M,Rok,Rok Hijau Panjang,M,111000.0,0.0,4.0
+SER039,SER039-L,Rok,Rok Hijau Panjang,L,115000.0,0.0,4.0
+SER039,SER039-XL,Rok,Rok Hijau Panjang,XL,119000.0,0.0,3.0
+SER039,SER039-L3,Rok,Rok Hijau Panjang,L3,123000.0,0.0,0.0
+SER039,SER039-L4,Rok,Rok Hijau Panjang,L4,127000.0,0.0,0.0
+SER039,SER039-L5,Rok,Rok Hijau Panjang,L5,131000.0,0.0,0.0
+SER039,SER039-L6,Rok,Rok Hijau Panjang,L6,135000.0,0.0,0.0
+SER040,SER040-01,Rok,Rok Biru Panjang,1,93000.0,0.0,0.0
+SER040,SER040-02,Rok,Rok Biru Panjang,2,95000.0,0.0,0.0
+SER040,SER040-03,Rok,Rok Biru Panjang,3,97000.0,0.0,0.0
+SER040,SER040-04,Rok,Rok Biru Panjang,4,99000.0,0.0,0.0
+SER040,SER040-05,Rok,Rok Biru Panjang,5,101000.0,0.0,0.0
+SER040,SER040-06,Rok,Rok Biru Panjang,6,103000.0,0.0,0.0
+SER040,SER040-S,Rok,Rok Biru Panjang,S,107000.0,18.0,3.0
+SER040,SER040-M,Rok,Rok Biru Panjang,M,111000.0,30.0,3.0
+SER040,SER040-L,Rok,Rok Biru Panjang,L,115000.0,0.0,1.0
+SER040,SER040-XL,Rok,Rok Biru Panjang,XL,119000.0,0.0,2.0
+SER040,SER040-L3,Rok,Rok Biru Panjang,L3,123000.0,25.0,2.0
+SER040,SER040-L4,Rok,Rok Biru Panjang,L4,127000.0,0.0,7.0
+SER040,SER040-L5,Rok,Rok Biru Panjang,L5,131000.0,2.0,3.0
+SER040,SER040-L6,Rok,Rok Biru Panjang,L6,135000.0,2.0,2.0
+SER041,SER041-01,Rok,Rok Abu-Abu Panjang,1,93000.0,0.0,0.0
+SER041,SER041-02,Rok,Rok Abu-Abu Panjang,2,95000.0,0.0,0.0
+SER041,SER041-03,Rok,Rok Abu-Abu Panjang,3,97000.0,0.0,0.0
+SER041,SER041-04,Rok,Rok Abu-Abu Panjang,4,99000.0,0.0,0.0
+SER041,SER041-05,Rok,Rok Abu-Abu Panjang,5,101000.0,0.0,0.0
+SER041,SER041-06,Rok,Rok Abu-Abu Panjang,6,103000.0,0.0,0.0
+SER041,SER041-S,Rok,Rok Abu-Abu Panjang,S,107000.0,0.0,11.0
+SER041,SER041-M,Rok,Rok Abu-Abu Panjang,M,111000.0,8.0,3.0
+SER041,SER041-L,Rok,Rok Abu-Abu Panjang,L,115000.0,7.0,2.0
+SER041,SER041-XL,Rok,Rok Abu-Abu Panjang,XL,119000.0,6.0,6.0
+SER041,SER041-L3,Rok,Rok Abu-Abu Panjang,L3,123000.0,10.0,2.0
+SER041,SER041-L4,Rok,Rok Abu-Abu Panjang,L4,127000.0,2.0,3.0
+SER041,SER041-L5,Rok,Rok Abu-Abu Panjang,L5,131000.0,2.0,3.0
+SER041,SER041-L6,Rok,Rok Abu-Abu Panjang,L6,135000.0,2.0,3.0
+SER042,SER042-01,Rok,Rok Hitam Panjang,1,93000.0,0.0,0.0
+SER042,SER042-02,Rok,Rok Hitam Panjang,2,95000.0,0.0,0.0
+SER042,SER042-03,Rok,Rok Hitam Panjang,3,97000.0,0.0,0.0
+SER042,SER042-04,Rok,Rok Hitam Panjang,4,99000.0,0.0,0.0
+SER042,SER042-05,Rok,Rok Hitam Panjang,5,101000.0,0.0,0.0
+SER042,SER042-06,Rok,Rok Hitam Panjang,6,103000.0,0.0,0.0
+SER042,SER042-S,Rok,Rok Hitam Panjang,S,107000.0,18.0,3.0
+SER042,SER042-M,Rok,Rok Hitam Panjang,M,111000.0,2.0,3.0
+SER042,SER042-L,Rok,Rok Hitam Panjang,L,115000.0,3.0,3.0
+SER042,SER042-XL,Rok,Rok Hitam Panjang,XL,119000.0,0.0,3.0
+SER042,SER042-L3,Rok,Rok Hitam Panjang,L3,123000.0,2.0,3.0
+SER042,SER042-L4,Rok,Rok Hitam Panjang,L4,127000.0,2.0,3.0
+SER042,SER042-L5,Rok,Rok Hitam Panjang,L5,131000.0,2.0,3.0
+SER042,SER042-L6,Rok,Rok Hitam Panjang,L6,135000.0,0.0,0.0
+SER043,SER043-01,Rok,Rok Pramuka Panjang,1,93000.0,3.0,5.0
+SER043,SER043-02,Rok,Rok Pramuka Panjang,2,95000.0,3.0,3.0
+SER043,SER043-03,Rok,Rok Pramuka Panjang,3,97000.0,7.0,3.0
+SER043,SER043-04,Rok,Rok Pramuka Panjang,4,99000.0,5.0,5.0
+SER043,SER043-05,Rok,Rok Pramuka Panjang,5,101000.0,1.0,5.0
+SER043,SER043-06,Rok,Rok Pramuka Panjang,6,103000.0,1.0,4.0
+SER043,SER043-S,Rok,Rok Pramuka Panjang,S,107000.0,13.0,5.0
+SER043,SER043-M,Rok,Rok Pramuka Panjang,M,111000.0,2.0,2.0
+SER043,SER043-L,Rok,Rok Pramuka Panjang,L,115000.0,0.0,12.0
+SER043,SER043-XL,Rok,Rok Pramuka Panjang,XL,119000.0,0.0,6.0
+SER043,SER043-L3,Rok,Rok Pramuka Panjang,L3,123000.0,3.0,5.0
+SER043,SER043-L4,Rok,Rok Pramuka Panjang,L4,127000.0,0.0,5.0
+SER043,SER043-L5,Rok,Rok Pramuka Panjang,L5,131000.0,0.0,5.0
+SER043,SER043-L6,Rok,Rok Pramuka Panjang,L6,135000.0,0.0,2.0
+SER044,SER044-01,Rok,Rok Biru Panjang Rempel Kiri Kanan,1,93000.0,0.0,0.0
+SER044,SER044-02,Rok,Rok Biru Panjang Rempel Kiri Kanan,2,95000.0,0.0,0.0
+SER044,SER044-03,Rok,Rok Biru Panjang Rempel Kiri Kanan,3,97000.0,0.0,0.0
+SER044,SER044-04,Rok,Rok Biru Panjang Rempel Kiri Kanan,4,99000.0,0.0,0.0
+SER044,SER044-05,Rok,Rok Biru Panjang Rempel Kiri Kanan,5,101000.0,0.0,0.0
+SER044,SER044-06,Rok,Rok Biru Panjang Rempel Kiri Kanan,6,103000.0,0.0,0.0
+SER044,SER044-S,Rok,Rok Biru Panjang Rempel Kiri Kanan,S,107000.0,0.0,5.0
+SER044,SER044-M,Rok,Rok Biru Panjang Rempel Kiri Kanan,M,111000.0,0.0,5.0
+SER044,SER044-L,Rok,Rok Biru Panjang Rempel Kiri Kanan,L,115000.0,0.0,5.0
+SER044,SER044-XL,Rok,Rok Biru Panjang Rempel Kiri Kanan,XL,119000.0,0.0,0.0
+SER044,SER044-L3,Rok,Rok Biru Panjang Rempel Kiri Kanan,L3,123000.0,0.0,0.0
+SER044,SER044-L4,Rok,Rok Biru Panjang Rempel Kiri Kanan,L4,127000.0,0.0,0.0
+SER044,SER044-L5,Rok,Rok Biru Panjang Rempel Kiri Kanan,L5,131000.0,0.0,0.0
+SER044,SER044-L6,Rok,Rok Biru Panjang Rempel Kiri Kanan,L6,135000.0,0.0,0.0
